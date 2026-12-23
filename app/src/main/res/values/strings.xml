@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Lumen Verbi</string>
+    <string name="app_subtitle">Catholic Bible · CCC · Church Fathers</string>
+    <string name="notif_channel_name">Floating Scripture Bubble</string>
+    <string name="notif_channel_desc">Keeps the Catholic Bible pearl bubble gently floating on your screen.</string>
+    <string name="notif_title">Lumen Verbi bubble is resting</string>
+    <string name="notif_text">Touch the floating pearl anytime for the Word of God, CCC &amp; Church Fathers.</string>
+    <string name="notif_action_open">Open Bible Bubble</string>
+    <string name="notif_action_hide">Hide Bubble</string>
+</resources>

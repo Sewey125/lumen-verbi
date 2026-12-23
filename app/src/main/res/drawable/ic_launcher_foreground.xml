@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer soft halo ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z"
+        android:strokeAlpha="0.32"
+        android:strokeColor="#DFB56A"
+        android:strokeWidth="1.4" />
+    <!-- Luminous pearl sphere -->
+    <path android:pathData="M54,30 A24,24 0 1,1 53.99,30 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="45"
+                android:centerY="44"
+                android:gradientRadius="32"
+                android:type="radial">
+                <item android:color="#FFFFFE" android:offset="0.0" />
+                <item android:color="#F4E8CC" android:offset="0.58" />
+                <item android:color="#B79E74" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Delicate golden cross at center -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,43 L54,65 M46,51 L62,51"
+        android:strokeColor="#1E2A44"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6" />
+    <!-- Small specular gleam -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M43,39 A4.5,3 35 1,1 42.9,39.1 Z" />
+</vector>
